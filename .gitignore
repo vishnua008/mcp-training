@@ -1,0 +1,6 @@
+.env
+.venv/*
+app.egg*/
+__pycache__/
+api_key_mcp-*
+.DS_Store
